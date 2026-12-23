@@ -1,0 +1,23 @@
+1,007,159 characters, 80 unique
+830,288 parameters, training on mps
+step     0 | train loss 4.526 | val loss 4.524 | 4s
+step   250 | train loss 2.248 | val loss 2.265 | 30s
+step   500 | train loss 1.854 | val loss 1.891 | 54s
+step   750 | train loss 1.681 | val loss 1.725 | 78s
+step  1000 | train loss 1.568 | val loss 1.622 | 101s
+step  1250 | train loss 1.498 | val loss 1.550 | 122s
+step  1500 | train loss 1.436 | val loss 1.504 | 144s
+step  1750 | train loss 1.404 | val loss 1.466 | 165s
+step  2000 | train loss 1.366 | val loss 1.432 | 186s
+step  2250 | train loss 1.336 | val loss 1.414 | 207s
+step  2500 | train loss 1.321 | val loss 1.405 | 228s
+step  2750 | train loss 1.298 | val loss 1.394 | 249s
+step  3000 | train loss 1.288 | val loss 1.379 | 270s
+saved little_women_gpt.pt
+
+--- sample ---
+Jo was laughed, and offering to charm,
+and the old off none played not to have ‘servant the big of string to
+spoke a new find a box, and the house while he has trouble rather a gentleman men
+long to like his an excerts to have was to find the sigh of child
+in his dismal friend. But not round should it 
